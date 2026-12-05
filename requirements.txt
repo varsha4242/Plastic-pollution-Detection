@@ -1,0 +1,38 @@
+# Plastic Pollution Detection Project — requirements.txt
+# All versions below were verified to install together and pass the full
+# test suite (tests/test_pipeline.py) in this project's dev environment.
+#
+# IMPORTANT — PyTorch / GPU (Windows + GTX 1650):
+# Do NOT `pip install` torch/torchvision from this file's version pins if
+# you want CUDA acceleration. Instead, go to https://pytorch.org/get-started/locally/
+# select: Stable / Windows / Pip / Python / CUDA (pick the version shown there
+# for your driver), and run the exact command it gives you FIRST, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# Then install everything else below normally. `torch.cuda.is_available()`
+# should return True afterwards.
+
+torch>=2.4.0
+torchvision>=0.19.0
+
+ultralytics==8.4.135
+opencv-python==4.13.0.92
+
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+xgboost==3.4.1
+joblib==1.5.3
+
+matplotlib==3.10.8
+pillow==12.1.1
+
+streamlit>=1.50.0
+folium==0.20.0
+streamlit-folium>=0.20.0
+
+pytest>=8.0.0
+
+# --- v2 additions ---
+plotly>=5.20.0
+segmentation-models-pytorch>=0.3.4   # U-Net / DeepLabV3+ (pulls timm)
+PyYAML>=6.0
